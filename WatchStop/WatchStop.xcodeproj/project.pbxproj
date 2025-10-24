@@ -1,0 +1,694 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F091032B2EABCD0500071BD9 /* WatchStop Watch App.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = F091032A2EABCD0500071BD9 /* WatchStop Watch App.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		F09103302EABCD0500071BD9 /* WatchStopApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = F091032F2EABCD0500071BD9 /* WatchStopApp.swift */; };
+		F09103322EABCD0500071BD9 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F09103312EABCD0500071BD9 /* ContentView.swift */; };
+		F09103342EABCD0700071BD9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F09103332EABCD0700071BD9 /* Assets.xcassets */; };
+		F09103372EABCD0700071BD9 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = F09103362EABCD0700071BD9 /* Preview Assets.xcassets */; };
+		F09103412EABCD0700071BD9 /* WatchStop_Watch_AppTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F09103402EABCD0700071BD9 /* WatchStop_Watch_AppTests.swift */; };
+		F091034B2EABCD0700071BD9 /* WatchStop_Watch_AppUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F091034A2EABCD0700071BD9 /* WatchStop_Watch_AppUITests.swift */; };
+		F091034D2EABCD0700071BD9 /* WatchStop_Watch_AppUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F091034C2EABCD0700071BD9 /* WatchStop_Watch_AppUITestsLaunchTests.swift */; };
+		F091035E2EABCD8000071BD9 /* StopwatchManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = F091035D2EABCD8000071BD9 /* StopwatchManager.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		F091032C2EABCD0500071BD9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F091031E2EABCD0400071BD9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F09103292EABCD0500071BD9;
+			remoteInfo = "WatchStop Watch App";
+		};
+		F091033D2EABCD0700071BD9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F091031E2EABCD0400071BD9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F09103292EABCD0500071BD9;
+			remoteInfo = "WatchStop Watch App";
+		};
+		F09103472EABCD0700071BD9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = F091031E2EABCD0400071BD9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F09103292EABCD0500071BD9;
+			remoteInfo = "WatchStop Watch App";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		F09103532EABCD0700071BD9 /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				F091032B2EABCD0500071BD9 /* WatchStop Watch App.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		F09103242EABCD0500071BD9 /* WatchStop.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WatchStop.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		F091032A2EABCD0500071BD9 /* WatchStop Watch App.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "WatchStop Watch App.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F091032F2EABCD0500071BD9 /* WatchStopApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchStopApp.swift; sourceTree = "<group>"; };
+		F09103312EABCD0500071BD9 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F09103332EABCD0700071BD9 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		F09103362EABCD0700071BD9 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		F091033C2EABCD0700071BD9 /* WatchStop Watch AppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WatchStop Watch AppTests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F09103402EABCD0700071BD9 /* WatchStop_Watch_AppTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchStop_Watch_AppTests.swift; sourceTree = "<group>"; };
+		F09103462EABCD0700071BD9 /* WatchStop Watch AppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "WatchStop Watch AppUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
+		F091034A2EABCD0700071BD9 /* WatchStop_Watch_AppUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchStop_Watch_AppUITests.swift; sourceTree = "<group>"; };
+		F091034C2EABCD0700071BD9 /* WatchStop_Watch_AppUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WatchStop_Watch_AppUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		F091035D2EABCD8000071BD9 /* StopwatchManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StopwatchManager.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F09103272EABCD0500071BD9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F09103392EABCD0700071BD9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F09103432EABCD0700071BD9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		F091031D2EABCD0400071BD9 = {
+			isa = PBXGroup;
+			children = (
+				F091032E2EABCD0500071BD9 /* WatchStop Watch App */,
+				F091033F2EABCD0700071BD9 /* WatchStop Watch AppTests */,
+				F09103492EABCD0700071BD9 /* WatchStop Watch AppUITests */,
+				F09103252EABCD0500071BD9 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		F09103252EABCD0500071BD9 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F09103242EABCD0500071BD9 /* WatchStop.app */,
+				F091032A2EABCD0500071BD9 /* WatchStop Watch App.app */,
+				F091033C2EABCD0700071BD9 /* WatchStop Watch AppTests.xctest */,
+				F09103462EABCD0700071BD9 /* WatchStop Watch AppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F091032E2EABCD0500071BD9 /* WatchStop Watch App */ = {
+			isa = PBXGroup;
+			children = (
+				F091032F2EABCD0500071BD9 /* WatchStopApp.swift */,
+				F09103312EABCD0500071BD9 /* ContentView.swift */,
+				F09103332EABCD0700071BD9 /* Assets.xcassets */,
+				F09103352EABCD0700071BD9 /* Preview Content */,
+				F091035D2EABCD8000071BD9 /* StopwatchManager.swift */,
+			);
+			path = "WatchStop Watch App";
+			sourceTree = "<group>";
+		};
+		F09103352EABCD0700071BD9 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				F09103362EABCD0700071BD9 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		F091033F2EABCD0700071BD9 /* WatchStop Watch AppTests */ = {
+			isa = PBXGroup;
+			children = (
+				F09103402EABCD0700071BD9 /* WatchStop_Watch_AppTests.swift */,
+			);
+			path = "WatchStop Watch AppTests";
+			sourceTree = "<group>";
+		};
+		F09103492EABCD0700071BD9 /* WatchStop Watch AppUITests */ = {
+			isa = PBXGroup;
+			children = (
+				F091034A2EABCD0700071BD9 /* WatchStop_Watch_AppUITests.swift */,
+				F091034C2EABCD0700071BD9 /* WatchStop_Watch_AppUITestsLaunchTests.swift */,
+			);
+			path = "WatchStop Watch AppUITests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F09103232EABCD0500071BD9 /* WatchStop */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F09103542EABCD0700071BD9 /* Build configuration list for PBXNativeTarget "WatchStop" */;
+			buildPhases = (
+				F09103222EABCD0500071BD9 /* Resources */,
+				F09103532EABCD0700071BD9 /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F091032D2EABCD0500071BD9 /* PBXTargetDependency */,
+			);
+			name = WatchStop;
+			productName = WatchStop;
+			productReference = F09103242EABCD0500071BD9 /* WatchStop.app */;
+			productType = "com.apple.product-type.application.watchapp2-container";
+		};
+		F09103292EABCD0500071BD9 /* WatchStop Watch App */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F09103502EABCD0700071BD9 /* Build configuration list for PBXNativeTarget "WatchStop Watch App" */;
+			buildPhases = (
+				F09103262EABCD0500071BD9 /* Sources */,
+				F09103272EABCD0500071BD9 /* Frameworks */,
+				F09103282EABCD0500071BD9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "WatchStop Watch App";
+			productName = "WatchStop Watch App";
+			productReference = F091032A2EABCD0500071BD9 /* WatchStop Watch App.app */;
+			productType = "com.apple.product-type.application";
+		};
+		F091033B2EABCD0700071BD9 /* WatchStop Watch AppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F09103572EABCD0700071BD9 /* Build configuration list for PBXNativeTarget "WatchStop Watch AppTests" */;
+			buildPhases = (
+				F09103382EABCD0700071BD9 /* Sources */,
+				F09103392EABCD0700071BD9 /* Frameworks */,
+				F091033A2EABCD0700071BD9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F091033E2EABCD0700071BD9 /* PBXTargetDependency */,
+			);
+			name = "WatchStop Watch AppTests";
+			productName = "WatchStop Watch AppTests";
+			productReference = F091033C2EABCD0700071BD9 /* WatchStop Watch AppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		F09103452EABCD0700071BD9 /* WatchStop Watch AppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F091035A2EABCD0700071BD9 /* Build configuration list for PBXNativeTarget "WatchStop Watch AppUITests" */;
+			buildPhases = (
+				F09103422EABCD0700071BD9 /* Sources */,
+				F09103432EABCD0700071BD9 /* Frameworks */,
+				F09103442EABCD0700071BD9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				F09103482EABCD0700071BD9 /* PBXTargetDependency */,
+			);
+			name = "WatchStop Watch AppUITests";
+			productName = "WatchStop Watch AppUITests";
+			productReference = F09103462EABCD0700071BD9 /* WatchStop Watch AppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		F091031E2EABCD0400071BD9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					F09103232EABCD0500071BD9 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					F09103292EABCD0500071BD9 = {
+						CreatedOnToolsVersion = 15.2;
+					};
+					F091033B2EABCD0700071BD9 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = F09103292EABCD0500071BD9;
+					};
+					F09103452EABCD0700071BD9 = {
+						CreatedOnToolsVersion = 15.2;
+						TestTargetID = F09103292EABCD0500071BD9;
+					};
+				};
+			};
+			buildConfigurationList = F09103212EABCD0400071BD9 /* Build configuration list for PBXProject "WatchStop" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = F091031D2EABCD0400071BD9;
+			productRefGroup = F09103252EABCD0500071BD9 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F09103232EABCD0500071BD9 /* WatchStop */,
+				F09103292EABCD0500071BD9 /* WatchStop Watch App */,
+				F091033B2EABCD0700071BD9 /* WatchStop Watch AppTests */,
+				F09103452EABCD0700071BD9 /* WatchStop Watch AppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F09103222EABCD0500071BD9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F09103282EABCD0500071BD9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F09103372EABCD0700071BD9 /* Preview Assets.xcassets in Resources */,
+				F09103342EABCD0700071BD9 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F091033A2EABCD0700071BD9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F09103442EABCD0700071BD9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		F09103262EABCD0500071BD9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F09103322EABCD0500071BD9 /* ContentView.swift in Sources */,
+				F09103302EABCD0500071BD9 /* WatchStopApp.swift in Sources */,
+				F091035E2EABCD8000071BD9 /* StopwatchManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F09103382EABCD0700071BD9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F09103412EABCD0700071BD9 /* WatchStop_Watch_AppTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F09103422EABCD0700071BD9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F091034D2EABCD0700071BD9 /* WatchStop_Watch_AppUITestsLaunchTests.swift in Sources */,
+				F091034B2EABCD0700071BD9 /* WatchStop_Watch_AppUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		F091032D2EABCD0500071BD9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F09103292EABCD0500071BD9 /* WatchStop Watch App */;
+			targetProxy = F091032C2EABCD0500071BD9 /* PBXContainerItemProxy */;
+		};
+		F091033E2EABCD0700071BD9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F09103292EABCD0500071BD9 /* WatchStop Watch App */;
+			targetProxy = F091033D2EABCD0700071BD9 /* PBXContainerItemProxy */;
+		};
+		F09103482EABCD0700071BD9 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F09103292EABCD0500071BD9 /* WatchStop Watch App */;
+			targetProxy = F09103472EABCD0700071BD9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		F091034E2EABCD0700071BD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		F091034F2EABCD0700071BD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		F09103512EABCD0700071BD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WatchStop Watch App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchStop;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreen.WatchStop.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Debug;
+		};
+		F09103522EABCD0700071BD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"WatchStop Watch App/Preview Content\"";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchStop;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				INFOPLIST_KEY_WKWatchOnly = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreen.WatchStop.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Release;
+		};
+		F09103552EABCD0700071BD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchStop;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreen.WatchStop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		F09103562EABCD0700071BD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_KEY_CFBundleDisplayName = WatchStop;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.samreen.WatchStop;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F09103582EABCD0700071BD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.samreen.WatchStop-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WatchStop Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WatchStop Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Debug;
+		};
+		F09103592EABCD0700071BD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.samreen.WatchStop-Watch-AppTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WatchStop Watch App.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/WatchStop Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Release;
+		};
+		F091035B2EABCD0700071BD9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.samreen.WatchStop-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "WatchStop Watch App";
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Debug;
+		};
+		F091035C2EABCD0700071BD9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.samreen.WatchStop-Watch-AppUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				TEST_TARGET_NAME = "WatchStop Watch App";
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.2;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F09103212EABCD0400071BD9 /* Build configuration list for PBXProject "WatchStop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F091034E2EABCD0700071BD9 /* Debug */,
+				F091034F2EABCD0700071BD9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F09103502EABCD0700071BD9 /* Build configuration list for PBXNativeTarget "WatchStop Watch App" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F09103512EABCD0700071BD9 /* Debug */,
+				F09103522EABCD0700071BD9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F09103542EABCD0700071BD9 /* Build configuration list for PBXNativeTarget "WatchStop" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F09103552EABCD0700071BD9 /* Debug */,
+				F09103562EABCD0700071BD9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F09103572EABCD0700071BD9 /* Build configuration list for PBXNativeTarget "WatchStop Watch AppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F09103582EABCD0700071BD9 /* Debug */,
+				F09103592EABCD0700071BD9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F091035A2EABCD0700071BD9 /* Build configuration list for PBXNativeTarget "WatchStop Watch AppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				F091035B2EABCD0700071BD9 /* Debug */,
+				F091035C2EABCD0700071BD9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = F091031E2EABCD0400071BD9 /* Project object */;
+}
